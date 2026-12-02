@@ -1,6 +1,6 @@
 # Ex.No: 5  Implementation of Steering behaviour-Pursue and Evade in Unity
-### DATE:                                                                            
-### REGISTER NUMBER : 
+### DATE:5.11.26                                                                            
+### REGISTER NUMBER :212225040093
 ### AIM: 
 To write a program to simulate the process of Pursue and Evade behavior in Unity using NavigationMeshAgent. 
 ### Algorithm:
@@ -107,7 +107,9 @@ public class Pursuer: MonoBehaviour
     
 ```
 ### Output:
+<img width="1577" height="876" alt="image" src="https://github.com/user-attachments/assets/6cc7dcfa-6b16-419f-81c4-e0b4ed0bff86" />
 
+<img width="1536" height="872" alt="image" src="https://github.com/user-attachments/assets/dac6dfb0-7587-42a6-829e-9b6d6ce3a173" />
 
 
 
