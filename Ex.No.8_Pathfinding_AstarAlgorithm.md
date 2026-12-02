@@ -136,6 +136,7 @@ Check the following
 2. Neighbors set manually via Inspector
 3. WaypointGraph script on a manager
 4. AICharacter assigned a start and goal
+```
 ### Output:
 <img width="1487" height="897" alt="image" src="https://github.com/user-attachments/assets/4a18d645-bf39-47b8-90ea-c1adcd29db9f" />
 
